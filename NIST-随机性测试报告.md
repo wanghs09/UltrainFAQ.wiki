@@ -1,7 +1,7 @@
 我们利用NIST（美国标准局）提供的随机性test suite对我们的随机数进行了测试。
 
 ## 测试代码
-我们公开的测试代码在https://github.com/wanghs09/randgen。
+我们公开的测试代码在https://github.com/wanghs09/randgen 。
 
 ## 随机数样例
 测试的数据为1,212,210组数据，二进制编码，如下图所见
